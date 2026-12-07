@@ -12,8 +12,6 @@ This site includes the labs for the Modern Automation with Terraform and Ansible
 
 ## Labs
 
-[lab information](https://docs.google.com/spreadsheets/d/1gPE9wbA1h7kBL-9TMX2YuImOnb1ArBrYDbAA7TuS7AM/edit?usp=sharing) 
-
 ### Day 1
 Lab 1: [Python guessing game](labs/py_guessing-game/index.md)    
 Lab 1a: [Intro Python guessing game](labs/py_guessing-game/index_intro.md)    
