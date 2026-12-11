@@ -5,6 +5,7 @@
 Each delivery has its own credentials sheet — open the one for **your** class (date and instructor).
 
 <!-- iis-class-links:start -->
+- **Modern Automation with Terraform and Ansible (12/14, Blanco)**: [class sheet](https://docs.google.com/spreadsheets/d/1f8HrpPEi-Oc8XPlzmrambAZaAfElJ0m1OyxJ3gODbmI/edit)   <!-- cohort:mata-2026-dec14-blanco -->
 - **Modern Automation with Terraform and Ansible (12/7, Smith)**: [class sheet](https://docs.google.com/spreadsheets/d/1pVt42-UFwMaoT6qhBdWJXJqI924uAPXBd-e9nSfOyjA/edit)   <!-- cohort:mata-2026-dec07-smith -->
 <!-- iis-class-links:end -->
 
